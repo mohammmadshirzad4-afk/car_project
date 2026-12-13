@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Vehicle image unavailable">
+  <rect width="1200" height="750" fill="#e9eff7"/>
+  <path d="M180 480h840l-50-150c-14-42-46-67-90-67H360c-45 0-78 26-95 67z" fill="#17243a"/>
+  <path d="m323 330 55-76h362l88 76z" fill="#f5f7fa"/>
+  <circle cx="350" cy="492" r="65" fill="#fff" stroke="#17243a" stroke-width="24"/>
+  <circle cx="850" cy="492" r="65" fill="#fff" stroke="#17243a" stroke-width="24"/>
+  <text x="600" y="640" text-anchor="middle" font-family="sans-serif" font-size="34" fill="#17243a">Image unavailable</text>
+</svg>
